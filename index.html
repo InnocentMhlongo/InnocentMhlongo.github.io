@@ -1,0 +1,272 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Personal portfolio website for Innocent Mhlongo, a Computer Science and Information Systems student building practical software projects."
+    />
+    <title>Innocent Mhlongo | Software Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="assets/css/styles.css" />
+    <script src="https://unpkg.com/lucide@latest/dist/umd/lucide.min.js" defer></script>
+    <script src="assets/js/main.js" defer></script>
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="#top" aria-label="Innocent Mhlongo home">
+        <span class="brand-mark">IM</span>
+        <span>Innocent Mhlongo</span>
+      </a>
+
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#work">Work</a>
+        <a href="#skills">Skills</a>
+        <a href="#experience">Experience</a>
+        <a href="assets/Innocent-Mhlongo-CV.pdf" target="_blank" rel="noreferrer">CV</a>
+        <a href="#contact">Contact</a>
+      </nav>
+
+      <button class="icon-button nav-toggle" type="button" aria-label="Open menu" aria-expanded="false">
+        <i data-lucide="menu"></i>
+      </button>
+    </header>
+
+    <main id="top">
+      <section class="hero section">
+        <div class="hero-copy">
+          <p class="eyebrow">Computer Science + Information Systems</p>
+          <h1>Building practical software for real-world problems.</h1>
+          <p class="hero-text">
+            I am Innocent Mhlongo, a BCom student at Nelson Mandela University with a strong mix of
+            business thinking, software development, tutoring, and hands-on project building.
+          </p>
+          <div class="hero-actions" aria-label="Profile links">
+            <a class="button primary" href="https://github.com/InnocentMhlongo" target="_blank" rel="noreferrer">
+              <i data-lucide="github"></i>
+              GitHub
+            </a>
+            <a
+              class="button secondary"
+              href="https://www.linkedin.com/in/innocent-mhlongo-6aa096226"
+              target="_blank"
+              rel="noreferrer"
+            >
+              <i data-lucide="linkedin"></i>
+              LinkedIn
+            </a>
+            <a class="button secondary" href="assets/Innocent-Mhlongo-CV.pdf" target="_blank" rel="noreferrer">
+              <i data-lucide="file-down"></i>
+              Download CV
+            </a>
+          </div>
+        </div>
+
+        <aside class="profile-panel" aria-label="Profile summary">
+          <img
+            class="avatar"
+            src="https://avatars.githubusercontent.com/u/138384090?v=4"
+            alt="Innocent Mhlongo GitHub profile avatar"
+          />
+          <div>
+            <h2>Innocent Mhlongo</h2>
+            <p>Building projects that solve real-world problems.</p>
+          </div>
+          <div class="profile-stats">
+            <span>
+              <strong>2</strong>
+              public repos
+            </span>
+            <span>
+              <strong>2023</strong>
+              GitHub start
+            </span>
+            <span>
+              <strong>CV</strong>
+              available
+            </span>
+          </div>
+        </aside>
+      </section>
+
+      <section class="section strip" aria-label="Highlights">
+        <div>
+          <span class="metric">Java</span>
+          <p>Android apps, OOP, socket-based systems</p>
+        </div>
+        <div>
+          <span class="metric">C#</span>
+          <p>ASP.NET and marketplace-style applications</p>
+        </div>
+        <div>
+          <span class="metric">Tutor</span>
+          <p>Data structures, web systems, macroeconomics, English</p>
+        </div>
+      </section>
+
+      <section id="work" class="section">
+        <div class="section-heading">
+          <p class="eyebrow">Selected GitHub Work</p>
+          <h2>Projects with practical scope</h2>
+        </div>
+
+        <div class="project-grid">
+          <article class="project-card featured">
+            <div class="project-topline">
+              <span class="tag">Java</span>
+              <a
+                class="icon-link"
+                href="https://github.com/InnocentMhlongo/sequence-dice-multiplayer-game"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Open Sequence Dice multiplayer game repository"
+              >
+                <i data-lucide="external-link"></i>
+              </a>
+            </div>
+            <h3>Sequence Dice Multiplayer Game</h3>
+            <p>
+              Android client and Java TCP server for real-time Sequence Dice rooms. The project uses
+              socket communication, read/write threads, blocking queues, and a custom protocol to coordinate players.
+            </p>
+            <ul class="feature-list">
+              <li>Online room creation and joining</li>
+              <li>Real-time multiplayer communication</li>
+              <li>Client-server architecture with TCP sockets</li>
+            </ul>
+          </article>
+
+          <article class="project-card">
+            <div class="project-topline">
+              <span class="tag">C#</span>
+              <a
+                class="icon-link"
+                href="https://github.com/InnocentMhlongo/thrift-clothing-marketplace"
+                target="_blank"
+                rel="noreferrer"
+                aria-label="Open thrift clothing marketplace repository"
+              >
+                <i data-lucide="external-link"></i>
+              </a>
+            </div>
+            <h3>Thrift Clothing Marketplace</h3>
+            <p>
+              Marketplace concept connecting people who want to buy and sell used clothing items,
+              combining product discovery with a practical commerce workflow.
+            </p>
+            <ul class="feature-list">
+              <li>Buyer and seller marketplace concept</li>
+              <li>C# application foundation</li>
+              <li>Focused on accessible second-hand fashion</li>
+            </ul>
+          </article>
+        </div>
+      </section>
+
+      <section id="skills" class="section two-column">
+        <div class="section-heading">
+          <p class="eyebrow">Capabilities</p>
+          <h2>Technical skills with a teaching mindset</h2>
+        </div>
+
+        <div class="skills-grid">
+          <div class="skill-group">
+            <i data-lucide="code-2"></i>
+            <h3>Development</h3>
+            <p>Java, C#, HTML, CSS, JavaScript, ASP.NET, Android development, and object-oriented programming.</p>
+          </div>
+          <div class="skill-group">
+            <i data-lucide="monitor-cog"></i>
+            <h3>Tools</h3>
+            <p>Visual Studio, IntelliJ IDEA, Android Studio, GitHub, and modern web development workflows.</p>
+          </div>
+          <div class="skill-group">
+            <i data-lucide="graduation-cap"></i>
+            <h3>Education</h3>
+            <p>Clear tutoring support across English, computer science fundamentals, data structures, and web systems.</p>
+          </div>
+          <div class="skill-group">
+            <i data-lucide="briefcase-business"></i>
+            <h3>Business Lens</h3>
+            <p>Information systems and economics background for building software that fits real user and business needs.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="experience" class="section timeline-section">
+        <div class="section-heading">
+          <p class="eyebrow">Background</p>
+          <h2>Education and experience</h2>
+        </div>
+
+        <div class="timeline">
+          <article>
+            <span class="timeline-dot"></span>
+            <p class="timeline-kicker">Nelson Mandela University</p>
+            <h3>BCom Computer Science and Information Systems</h3>
+            <p>
+              Combining computing, business, information systems, and economic thinking to solve practical problems.
+            </p>
+          </article>
+          <article>
+            <span class="timeline-dot"></span>
+            <p class="timeline-kicker">Student Support</p>
+            <h3>Student assistant and tutor</h3>
+            <p>
+              Supported learning in Data Structures and Algorithms, Web Systems, Introduction to Macroeconomics, and English.
+            </p>
+          </article>
+          <article>
+            <span class="timeline-dot"></span>
+            <p class="timeline-kicker">Certification</p>
+            <h3>TEFL/TESOL certified</h3>
+            <p>
+              Brings communication, academic writing, and personalized guidance into technical education and mentoring.
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section id="contact" class="section contact-section">
+        <div>
+          <p class="eyebrow">Contact</p>
+          <h2>Let us build something useful.</h2>
+          <p>
+            I am interested in software projects, tutoring, web systems, Android development, and ideas where
+            technology can make daily work simpler.
+          </p>
+        </div>
+        <div class="contact-actions">
+          <a class="button primary" href="https://github.com/InnocentMhlongo" target="_blank" rel="noreferrer">
+            <i data-lucide="github"></i>
+            View GitHub
+          </a>
+          <a class="button secondary" href="assets/Innocent-Mhlongo-CV.pdf" target="_blank" rel="noreferrer">
+            <i data-lucide="file-text"></i>
+            Download CV
+          </a>
+          <a
+            class="button secondary"
+            href="https://www.linkedin.com/in/innocent-mhlongo-6aa096226"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <i data-lucide="send"></i>
+            Connect on LinkedIn
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <p>&copy; <span id="year"></span> Innocent Mhlongo. Built as a modern static portfolio.</p>
+      <a href="#top">Back to top</a>
+    </footer>
+  </body>
+</html>
